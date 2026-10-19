@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Unit Converter</h1>
+    <p>Length, mass, temperature, volume and time.</p>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab is-active" data-cat="length" type="button">Length</button>
+    <button class="tab" data-cat="mass" type="button">Mass</button>
+    <button class="tab" data-cat="temperature" type="button">Temp</button>
+    <button class="tab" data-cat="volume" type="button">Volume</button>
+    <button class="tab" data-cat="time" type="button">Time</button>
+  </nav>
+
+  <div class="panel">
+    <div class="row">
+      <label for="fromValue">From</label>
+      <div class="control">
+        <input type="number" id="fromValue" value="1" step="any">
+        <select id="fromUnit"></select>
+      </div>
+    </div>
+
+    <button class="swap" id="swap" type="button" aria-label="Swap units">⇅</button>
+
+    <div class="row">
+      <label for="toValue">To</label>
+      <div class="control">
+        <input type="text" id="toValue" readonly>
+        <select id="toUnit"></select>
+      </div>
+    </div>
+  </div>
+
+  <p class="note" id="note"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
